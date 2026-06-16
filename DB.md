@@ -1,3 +1,3 @@
-<img width="1263" height="586" alt="db schema" src="https://github.com/user-attachments/assets/5097943e-3007-4856-a2fe-9f07d8bc1abe" />
+<img width="1463" height="686" alt="db schema" src="https://github.com/user-attachments/assets/edda5639-a310-42f0-9419-2528092ace9c" />
 
 done in [dbdiagram.io](https://dbdiagram.io)
