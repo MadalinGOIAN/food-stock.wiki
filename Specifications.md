@@ -1,0 +1,17 @@
+## Auth
+- The system should authenticate and authorize the user
+- The system should grant app permissions based on the user's role
+
+## Roles
+1. Household owner
+2. Resident
+
+## Products
+- Users should see products available in their household
+- If the product is running low, they could mark it for the next grocery shopping
+- Users should add products in their household
+
+## Households
+- Users could belong to multiple households
+- The user that created a household will be automatically set as household owner
+- Only household owners can edit/delete their household
