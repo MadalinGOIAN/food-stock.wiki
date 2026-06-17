@@ -20,3 +20,7 @@
 ## Users
 - Household owners could promote/demote other household members
 - If a single-owner household loses it, ownership should be transferred to another member
+
+## Invites
+- An owner could send invites to another users to become members of its household
+- If, on accept, the user does not exist, the system should trigger an account creation workflow
