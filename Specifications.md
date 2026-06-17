@@ -15,3 +15,8 @@
 - Users could belong to multiple households
 - The user that created a household will be automatically set as household owner
 - Only household owners can edit/delete their household
+- If a household loses all its members, the system should delete it
+
+## Users
+- Household owners could promote/demote other household members
+- If a single-owner household loses it, ownership should be transferred to another member
