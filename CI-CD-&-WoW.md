@@ -1,26 +1,19 @@
 1. Branch off from ``main``
-<img width="261" height="144" alt="main branch-off" src="https://github.com/user-attachments/assets/ffe184d8-16ce-4553-827e-ac782d56d0af" />
+<img width="357" height="144" alt="main branch-off" src="https://github.com/user-attachments/assets/e580908a-55dc-4bd1-9f15-1f7792509287" />
 <br/><br/>
 
-2. Open pull request to ``staging``
-<img width="309" height="256.5" alt="staging pr" src="https://github.com/user-attachments/assets/03ec005b-f844-4aba-8376-c0ba62d84681" />
+2. Open pull request to ``dev``
+<img width="357" height="252" alt="dev pr" src="https://github.com/user-attachments/assets/ff4fd972-d671-4599-824d-3cc97a56823f" />
 <br/><br/>
 
-3. Merge with ``staging`` after Github Actions check finishes
-<img width="261" height="301.5" alt="staging merge" src="https://github.com/user-attachments/assets/5affff31-4d3c-4f18-bb04-92d6d70ade2a" />
+3. Merge with ``dev`` after Github Actions check finishes
+<img width="357" height="301.5" alt="dev merge" src="https://github.com/user-attachments/assets/ad6b6cc8-27a3-4af7-a04f-8c1953873487" />
 <br/><br/>
 
-4. Push on ``staging`` triggers Github Actions check and Cloud Build, deploying on Cloud Run staging instance on success
-<img width="258" height="282" alt="staging deploy" src="https://github.com/user-attachments/assets/d094e5f6-4398-48c8-b606-4cb92da23157" />
+4. Push on ``dev`` triggers Github Actions check
+<img width="51" height="229.5" alt="dev check" src="https://github.com/user-attachments/assets/9f444eda-485f-442a-984c-9f0c9036f656" />
 <br/><br/>
 
-5. Open pull request  to ``main``
-<img width="159" height="217.5" alt="main pr" src="https://github.com/user-attachments/assets/b2393321-94cc-4299-87ea-de1c9e0db57f" />
-<br/><br/>
-
-6. Merge with ``main`` after Github Actions check finishes
-<img width="159" height="267" alt="main merge" src="https://github.com/user-attachments/assets/d86125ec-33a2-4916-b98c-5d29b17d2621" />
-<br/><br/>
-
-7. Push on ``main`` triggers Github Actions check and Cloud Build, deploying on Cloud Run production instance on success
-<img width="255" height="282" alt="main deploy" src="https://github.com/user-attachments/assets/38795997-c1dd-44e0-bd26-b79c3a0dc0f3" />
+5. Repeat steps 2-4 for ``staging`` and ``main``
+    - push on ``staging`` and ``main`` also trigger Cloud Build, deploying on Cloud Run staging/production instance on success
+<img width="303" height="282" alt="staging/main merge" src="https://github.com/user-attachments/assets/0fc2c642-e3ec-4f91-9196-525c83360f9e" />
