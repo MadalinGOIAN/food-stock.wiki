@@ -2,6 +2,7 @@
 - The system should let users create an account
 - The system should authenticate and authorize the user
 - The system should grant app permissions based on the user's role
+- The system should let users delete their accounts
 
 ## Roles
 1. Household owner
