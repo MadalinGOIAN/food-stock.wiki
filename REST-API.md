@@ -46,7 +46,7 @@ Clears session cookies
 
 ## /account
 ### DELETE /auth/account
-Proxies account deletion request to Supabase server
+Re-authenticates user and soft-deletes their account
 
 **Request**
 - `password`: string
