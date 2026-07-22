@@ -9,4 +9,8 @@ Food Stock is an app to keep track of the products inside your household (pantry
   - Web: ```React```
   - Mobile: ```Flutter```
 - Auth: ```Supabase```
-- Cloud provider: ```Google Cloud Platform```
+- Deployment:
+  - Backend: ```Google Cloud Platform```
+  - Frontend: ```Vercel```
+- DevOps:
+  - DNS: ```Cloudflare```
